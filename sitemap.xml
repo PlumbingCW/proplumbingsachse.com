@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://proplumbingsachse.com/about/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/carbon-monoxide-leak-detection-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/cleaning-drains-that-smell-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/garbage-disposal-repair-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/hydro-jetting-old-pipes-safety-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbingsachse.com/blog/carbon-monoxide-leak-detection-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/cleaning-drains-that-smell-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/garbage-disposal-repair-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/hydro-jetting-old-pipes-safety-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingsachse.com/blog/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/pipe-lining-sewer-repair-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/repiping-house-on-slab-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/signs-you-need-drains-cleaned-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/slab-leak-repair-expert-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/tankless-water-heater-energy-efficient-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/toilet-and-bathtub-clogged-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/toilet-tank-installation-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/under-slab-plumbing-rough-in-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/water-heater-heating-element-repair-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/blog/water-heater-sensor-replacement-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/burst-pipe-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/commercial-plumbing/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbingsachse.com/blog/pipe-lining-sewer-repair-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/trenchless-1-c93dbb569e.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/repiping-house-on-slab-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/slab-x1-241923bd20.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/signs-you-need-drains-cleaned-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/slab-leak-repair-expert-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/tankless-water-heater-energy-efficient-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/toilet-and-bathtub-clogged-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/toilet-tank-installation-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/under-slab-plumbing-rough-in-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/basement-rough-in-x1-e12ab01fb9.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/water-heater-heating-element-repair-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/blog/water-heater-sensor-replacement-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/heater-4-97d28ed90e.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/burst-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/burst-2-d5fbc269a1.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/commercial-sink-repair-x1-0be425a331.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingsachse.com/contact/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/drain-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/emergency-plumber-garland-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/emergency-plumber-murphy-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/emergency-plumber-wylie-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/faucet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/garbage-disposal/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/hydro-jetting/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbingsachse.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/emergency-plumber-garland-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/emergency-plumber-murphy-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/emergency-plumber-wylie-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/shower-controls-x1-ea266c61e8.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/faucet-1-8f349350a7.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/garbage-disposal/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingsachse.com/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/leak-detection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/plumber-heritage-park-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/plumber-jackson-meadows-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/plumber-parkwood-ranch-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/plumber-salmon-estates-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/plumber-woodbridge-sachse-tx/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/plumbing-installation/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbingsachse.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/meter-x2-1e1764de97.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/plumber-heritage-park-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/plumber-jackson-meadows-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/drain-x2-26c5b44f3e.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/plumber-parkwood-ranch-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/plumber-salmon-estates-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/repair-2-ffd3721147.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/plumber-woodbridge-sachse-tx/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/toilet-2-22c8e77ec6.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingsachse.com/privacy-policy/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/repiping/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbingsachse.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/slab-x3-e3c72d1355.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingsachse.com/service-areas/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://proplumbingsachse.com/services/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/sewer-inspection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/sewer-line-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/sewer-line-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/slab-leak-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/tankless-water-heater/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbingsachse.com/sewer-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/sewer-3-75fccf4052.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/trenchless-1-c93dbb569e.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/slab-leak-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/slab-x1-241923bd20.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingsachse.com/terms/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/toilet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/water-heater-installation/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/water-heater-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/water-heater-replacement/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://proplumbingsachse.com/water-softener-filtration/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://proplumbingsachse.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/heater-4-97d28ed90e.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingsachse.com/water-softener-filtration/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/softener-2-5fc72fc7c2.webp</image:loc></image:image><image:image><image:loc>https://proplumbingsachse.com/assets/images/editorial/filter-1-d20f85264b.webp</image:loc></image:image></url>
 </urlset>
